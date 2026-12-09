@@ -1182,7 +1182,7 @@ body.dark .nav-item.active {
           <div class="form-group">
             <label class="form-label" for="calc-product">انتخاب محصول</label>
             <select class="form-select" id="calc-product">
-              <option value="ss">Dr.Web Security Space (رایانه + موبایل رایگان)</option>
+              <option value="ss">Dr.Web Security Space (رایانه )</option>
               <option value="mobile">Dr.Web Mobile Security (ویژه اندروید)</option>
               <option value="katana">Dr.Web Katana (ضدباج‌افزار پیشگیرانه ویندوز)</option>
             </select>
@@ -1192,16 +1192,10 @@ body.dark .nav-item.active {
             <div class="seg-group">
               <button class="seg-btn active" data-calc-devices="1">۱ کاربر</button>
               <button class="seg-btn" data-calc-devices="2">۲ کاربر</button>
-              <button class="seg-btn" data-calc-devices="3">۳ کاربر</button>
+              <button class="seg-btn" data-calc-devices="3">4 کاربر</button>
               <button class="seg-btn" data-calc-devices="5">۵ کاربر</button>
             </div>
           </div>
-          <div class="form-group">
-            <label class="form-label">مدت اعتبار لایسنس</label>
-            <div class="seg-group cols-2">
-              <button class="seg-btn active" data-calc-years="1">۱ ساله</button>
-              <button class="seg-btn" data-calc-years="2">۲ ساله (۱۵٪ ارزان‌تر)</button>
-            </div>
           </div>
           <div class="calc-summary">
             <div>
@@ -1864,16 +1858,16 @@ window.APP_CONFIG = {
   // Render Calculator
   function updateCalculator() {
     const basePrices = {
-      ss: 590000,
-      mobile: 145000,
-      katana: 420000
+      ss: 1430000,
+      mobile: 627000,
+      katana: 429000
     };
     const names = {
       ss: "Dr.Web Security Space",
       mobile: "Dr.Web Mobile Security",
       katana: "Dr.Web Katana"
     };
-    const deviceMultipliers = { 1: 1, 2: 1.75, 3: 2.17, 5: 3.3 };
+    const deviceMultipliers = { 1: 1, 2: 1.75, 4: 2.17, 5: 3.3 };
     const yearMultipliers = { 1: 1, 2: 1.7 };
 
     const base = basePrices[calcState.productType] || 590000;
